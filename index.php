@@ -180,8 +180,8 @@
 <footer id="contact">
 
     <h2>StyleHub.</h2>
-
     <p>Wear Your Style. Express Yourself.</p>
+    <p>vidhi Rathos</p>
 
     <p>© 2026 StyleHub. All Rights Reserved.</p>
 
