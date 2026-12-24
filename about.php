@@ -15,19 +15,18 @@
         <p class="section-kicker">OUR STORY</p>
         <h1>Style that feels like you.</h1>
         <p>StyleHUB is a place to explore everyday fashion for him and her. Find the pieces that fit your day, your plans and your personal style.</p>
-        <a class="about-primary-link" href="products.php">Explore the collection <span aria-hidden="true">&#8594;</span></a>
+        <a class="about-primary-link" href="products.php?choose_category=1">Explore the collection <span aria-hidden="true">&#8594;</span></a>
     </section>
 
     <section class="about-video-section">
         <div class="about-video-copy">
             <p class="section-kicker">STYLE IN MOTION</p>
             <h2>A closer look at fashion and finding your style.</h2>
-            <p>Take a short visual tour through a clothing collection for a little style inspiration.</p>
-            <small>Stock footage via <a href="https://www.pexels.com/video/various-clothing-and-apparel-at-a-store-8306450/" target="_blank" rel="noopener noreferrer">Pexels</a>.</small>
+            <p>Watch the StyleHUB promo for a little inspiration from the collection.</p>
         </div>
-        <video class="about-video" controls preload="metadata" poster="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&q=80" aria-label="Clothing and apparel in a fashion store">
-            <source src="https://videos.pexels.com/video-files/8306450/8306450-hd_1920_1080_25fps.mp4" type="video/mp4">
-            Your browser does not support embedded video. <a href="https://www.pexels.com/video/various-clothing-and-apparel-at-a-store-8306450/">View the video on Pexels</a>.
+        <video class="about-video" controls playsinline preload="metadata" poster="img/b4.jpeg" aria-label="StyleHUB fashion promotional video">
+            <source src="./stylehub.mp4" type="video/mp4">
+            Your browser does not support embedded video. <a href="./stylehub.mp4">Watch the StyleHUB video</a>.
         </video>
     </section>
 
@@ -80,13 +79,40 @@
         </div>
     </section>
 
+    <section class="style-edit-intro">
+        <p class="section-kicker">THE STYLEHUB EDIT</p>
+        <h2>Good style. Your own way.</h2>
+        <p>Simple ideas for putting together outfits that feel comfortable, confident and completely you. Start with pieces you enjoy wearing, then let the small details make a look your own.</p>
+    </section>
+
+    <section class="style-edit-guides" aria-label="Everyday styling tips">
+        <article class="style-guide-card">
+            <span>01 / THE EVERYDAY SHIRT</span>
+            <h2>One shirt, a few good ways</h2>
+            <p>Wear it buttoned for a cleaner look, open over a tee for an easy layer, or roll the sleeves when the day gets casual.</p>
+            <a href="products.php?category=Men%20-%20Shirt">Explore shirts <span aria-hidden="true">&#8594;</span></a>
+        </article>
+        <article class="style-guide-card">
+            <span>02 / THE EASY TEE</span>
+            <h2>Keep the base uncomplicated</h2>
+            <p>A comfortable tee works with denim, trousers and relaxed layers. Try a simple colour first, then add a shade you love.</p>
+            <a href="products.php?category=Women%20-%20T-Shirt">Explore T-shirts <span aria-hidden="true">&#8594;</span></a>
+        </article>
+        <article class="style-guide-card">
+            <span>03 / THE FINISHING TOUCH</span>
+            <h2>Make it feel like yours</h2>
+            <p>Fit, colour and the way you wear a piece all matter. Pick what suits your day and let confidence do the rest.</p>
+            <a href="products.php">Browse all styles <span aria-hidden="true">&#8594;</span></a>
+        </article>
+    </section>
+
     <section class="about-next">
         <div>
             <p class="section-kicker">YOUR STYLE STARTS HERE</p>
             <h2>Find your next favourite.</h2>
         </div>
         <div class="about-next-links">
-            <a href="products.php">Shop the collection <span aria-hidden="true">&#8594;</span></a>
+            <a href="products.php?choose_category=1">Shop the collection <span aria-hidden="true">&#8594;</span></a>
             <a href="reviews.php">Read customer reviews <span aria-hidden="true">&#8594;</span></a>
         </div>
     </section>
