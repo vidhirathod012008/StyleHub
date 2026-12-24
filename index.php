@@ -33,8 +33,8 @@ require_once __DIR__ . '/config/db.php';
             Thoughtful everyday pieces, made for wherever your day takes you.
         </p>
 
-        <a href="products.php" class="shop-btn">
-            Shop the collection <span aria-hidden="true">→</span>
+        <a href="products.php?choose_category=1" class="shop-btn">
+            Shop Now <span aria-hidden="true">→</span>
         </a>
 
     </div>
@@ -47,7 +47,7 @@ require_once __DIR__ . '/config/db.php';
         <p class="section-kicker">A LITTLE ABOUT US</p>
         <h2>Good style should feel like you.</h2>
         <p>StyleHUB brings together easy-to-wear fashion for the everyday. Explore pieces for work, weekends and everything in between, then make each look your own.</p>
-        <a class="story-link" href="products.php">Explore the collection <span aria-hidden="true">&#8594;</span></a>
+        <a class="story-link" href="products.php?choose_category=1">Explore the collection <span aria-hidden="true">&#8594;</span></a>
     </div>
     <div class="brand-story-note">
         <span class="story-mark" aria-hidden="true">S.</span>
