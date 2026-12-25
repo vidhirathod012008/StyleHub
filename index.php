@@ -1,8 +1,3 @@
-<?php
-session_start();
-require_once __DIR__ . '/config/db.php';
-?>
-
 <!DOCTYPE html>
 <html lang="en"> 
 <head>
@@ -86,6 +81,14 @@ require_once __DIR__ . '/config/db.php';
         <a href="my_profile.php"><span>05</span><strong>My profile</strong><b aria-hidden="true">&#8594;</b></a>
         <a href="#about"><span>06</span><strong>About StyleHUB</strong><b aria-hidden="true">&#8594;</b></a>
     </div>
+    <div class="explore-gallery">
+        <h3>Everyday style inspiration</h3>
+        <div class="explore-gallery-grid">
+            <a href="products.php?category=Men" aria-label="Shop men's clothing" style="--gallery-image:url('https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&amp;fit=crop&amp;w=900&amp;q=85')"><span>MEN'S STYLE</span></a>
+            <a href="products.php?category=Women" aria-label="Shop women's clothing" style="--gallery-image:url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&amp;fit=crop&amp;w=900&amp;q=85')"><span>WOMEN'S STYLE</span></a>
+            <a href="products.php?category=Women" aria-label="Explore everyday fashion for men and women" style="--gallery-image:url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&amp;fit=crop&amp;w=900&amp;q=85')"><span>EVERYDAY LOOKS</span></a>
+        </div>
+    </div>
 </section>
 
 <section class="shopping-points" aria-label="The StyleHUB experience">
@@ -138,9 +141,6 @@ require_once __DIR__ . '/config/db.php';
         <p>&copy; 2026 StyleHUB. All rights reserved.</p>
     </div>
 </footer>
-
-
-
 
 </body>
 </html>
