@@ -1,6 +1,6 @@
 <div class="site-promo">
     <span>NEW SEASON, NEW YOU</span>
-    <a href="products.php">Explore the collection <span aria-hidden="true">&#8594;</span></a>
+    <a href="products.php?choose_category=1">Explore the collection <span aria-hidden="true">&#8594;</span></a>
 </div>
 
 <header class="header">
@@ -39,13 +39,18 @@
             </div>
         </div>
         <a href="reviews.php">Reviews</a>
-        <a href="index.php#contact">Contact</a>
+        <a href="contact.php">Contact</a>
     </nav>
     <nav class="account-navbar" aria-label="Account navigation">
+        <?php if (isset($_SESSION['customer_id'])) { ?>
         <a href="my_orders.php">My Orders</a>
         <a href="cart.php">Cart</a>
         <a href="my_profile.php">My Profile</a>
         <a href="logout.php">Logout</a>
+        <?php } else { ?>
+        <a href="login.php">Login</a>
+        <a href="register.php">Sign up</a>
+        <?php } ?>
     </nav>
     </div>
 

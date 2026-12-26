@@ -1,3 +1,8 @@
+<?php
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+?>
 <!DOCTYPE html>
 <html lang="en"> 
 <head>
@@ -141,6 +146,5 @@
         <p>&copy; 2026 StyleHUB. All rights reserved.</p>
     </div>
 </footer>
-
 </body>
 </html>
