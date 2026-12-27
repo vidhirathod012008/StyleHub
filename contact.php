@@ -9,7 +9,7 @@ require_once __DIR__ . '/config/db.php';
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact StyleHUB | We’re Here to Help</title>
     <meta name="description" content="Get help with your StyleHUB account, orders, or shopping experience.">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <?php include 'header.php'; ?>

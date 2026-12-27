@@ -11,7 +11,7 @@ if (session_status() === PHP_SESSION_NONE) {
 
     <title>StyleHub | Fashion Store</title>
 
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -146,5 +146,9 @@ if (session_status() === PHP_SESSION_NONE) {
         <p>&copy; 2026 StyleHUB. All rights reserved.</p>
     </div>
 </footer>
+
+
+
+
 </body>
 </html>
